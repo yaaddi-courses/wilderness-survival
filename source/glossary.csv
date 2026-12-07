@@ -1,0 +1,84 @@
+term,definition,link,introduced_by_card_id,article
+STOP protocol,"A four-step panic-control framework—Stop, Think, Observe, Plan—used before taking action in an emergency.",,1,01-core-priorities#stop-protocol
+Rule of Threes,"A triage guideline estimating survival limits: roughly 3 minutes without air, 3 hours without shelter in harsh weather, 3 days without water, and 3 weeks without food.",,7,01-core-priorities#rule-of-threes
+Ten Essentials,A classic list of ten core wilderness gear categories covering navigation shelter water fire insulation illumination first aid nutrition repair and sun protection.,,13,01-core-priorities#ten-essentials
+Conduction,Direct heat transfer from a warmer body to a colder surface it touches such as bare ground or snow.,,19,02-body-heat-layering#conduction
+Convection,Heat loss carried away from the body by moving air or moving water.,,19,02-body-heat-layering#convection
+Radiation,Heat emitted from exposed skin into cooler surrounding air as infrared energy.,,19,02-body-heat-layering#radiation
+Evaporation,Cooling that occurs when sweat or wet clothing turns into vapor and draws heat from the skin.,,19,02-body-heat-layering#evaporation
+Base layer,The moisture-wicking clothing layer worn next to the skin to pull sweat away from the body.,,29,02-body-heat-layering#base-layer
+Insulating layer,The middle clothing layer such as fleece or down that traps warm air close to the body.,,29,02-body-heat-layering#insulating-layer
+Shell layer,The outer windproof and waterproof clothing layer that shields inner layers from rain and wind.,,29,02-body-heat-layering#shell-layer
+Widowmaker,A dead or broken tree limb or unstable standing tree that can fall onto a shelter without warning.,,39,03a-emergency-shelter#widowmaker
+Flash flood zone,A low-lying canyon or dry streambed that can fill rapidly with fast-moving water from distant rain.,,39,03a-emergency-shelter#flash-flood-zone
+Cold air sink,A valley floor or depression where denser cold air settles at night and makes temperatures lower than on slopes.,,39,03a-emergency-shelter#cold-air-sink
+Ground insulation,Dry material such as leaves or boughs placed beneath the body to block conductive heat loss into cold earth.,,47,03a-emergency-shelter#ground-insulation
+Debris hut,A small insulated shelter built with a ridgepole ribbed branches and a thick layer of dry leaves to trap body heat.,,47,03a-emergency-shelter#debris-hut
+Lean-to,A single-sloped shelter wall angled against wind and rain that can reflect warmth from a nearby fire.,,47,03a-emergency-shelter#lean-to
+Bowline,A non-slip loop knot that stays easy to untie after heavy load and is used for shelter anchors and rescue lines.,,55,03b-shelter-knots#bowline
+Clove hitch,A quick binding knot wrapped around a post or tree to start a shelter ridgeline.,,55,03b-shelter-knots#clove-hitch
+Taut-line hitch,An adjustable friction-hitch loop that lets you tighten or loosen a tarp guyline.,,55,03b-shelter-knots#taut-line-hitch
+Rolling boil,Vigorous bubbling water held for 1 minute (or 3 minutes above 6500 feet) to kill disease-causing microbes.,,63,04-water-hydration-food#rolling-boil
+Microfiltration,Passing water through a fine membrane filter that traps bacteria and parasites though standard units may miss viruses.,,63,04-water-hydration-food#microfiltration
+Chemical disinfection,Treating water with chlorine dioxide or iodine to neutralize microbes while noting slower action in cold murky water.,,63,04-water-hydration-food#chemical-disinfection
+Pathogens,Disease-causing microorganisms such as bacteria viruses and parasites that contaminate untreated surface water.,,63,04-water-hydration-food#pathogens
+Dehydration,A deficit of body water that impairs thinking endurance and temperature regulation.,,73,04-water-hydration-food#dehydration
+Electrolytes,Essential minerals such as sodium and potassium lost in sweat that support nerve and muscle function.,,73,04-water-hydration-food#electrolytes
+Hyponatremia,Dangerously low blood sodium caused by drinking excessive plain water without replacing electrolytes during heavy sweating.,,73,04-water-hydration-food#hyponatremia
+Caloric trade-off,The energy balance comparing calories spent searching for wild food against the calories actually gained.,,81,04-water-hydration-food#caloric-trade-off
+Fire triangle,The three elements required for combustion—heat fuel and oxygen—removing any one puts out the fire.,,89,05-fire-craft#fire-triangle
+Tinder,Fine dry easily ignited material such as birch bark or dry grass that catches an initial spark or flame.,,89,05-fire-craft#tinder
+Kindling,Small dry twigs roughly pencil-thick that catch fire from tinder and build enough heat to ignite larger wood.,,89,05-fire-craft#kindling
+Fuelwood,Larger seasoned branches or logs that sustain a fire for prolonged warmth and cooking.,,89,05-fire-craft#fuelwood
+Ferrocerium rod,A synthetic metal rod scraped with a sharp striker to throw hot sparks even when wet.,,99,05-fire-craft#ferrocerium-rod
+Bow drill,A friction fire-making tool that spins a wooden spindle against a hearth board to create a glowing ember.,,99,05-fire-craft#bow-drill
+Char cloth,Partially burned natural fabric that catches a faint spark easily and glows to ignite a tinder bundle.,,99,05-fire-craft#char-cloth
+Hypothermia,A dangerous drop in core body temperature below 35 C (95 F) causing shivering clumsiness and confusion.,,113,06-cold-emergencies#hypothermia
+Wind chill,Accelerated heat loss caused by wind stripping the thin warm air layer around exposed skin.,,113,06-cold-emergencies#wind-chill
+Afterdrop,A continued drop in core temperature after cold exposure ends as cold blood from limbs returns to the core.,,113,06-cold-emergencies#afterdrop
+Frostbite,Freezing of skin and underlying tissue in subzero conditions most commonly affecting fingers toes ears and nose.,,121,06-cold-emergencies#frostbite
+Trench foot,Non-freezing tissue damage caused by prolonged exposure of feet to cold damp conditions.,,121,06-cold-emergencies#trench-foot
+Snow blindness,Painful ultraviolet burn of the cornea caused by intense sunlight reflecting off snow or ice.,,121,06-cold-emergencies#snow-blindness
+Quinzhee,A hollow dome shelter carved from a settled mound of packed snow that insulates occupants from severe cold.,,129,07a-snow-shelters-avalanche#quinzhee
+Snow cave,A shelter excavated directly into a deep stable snowdrift to block wind and maintain near-freezing interior air.,,129,07a-snow-shelters-avalanche#snow-cave
+Ventilation hole,An open air vent poked through a snow shelter roof to keep fresh oxygen flowing and prevent gas buildup.,,129,07a-snow-shelters-avalanche#ventilation-hole
+Carbon monoxide,A colorless odorless toxic gas produced by combustion that can accumulate inside unventilated shelters.,,129,07a-snow-shelters-avalanche#carbon-monoxide
+Avalanche terrain,Snow-covered slopes typically between 30 and 45 degrees where slab fractures can release sliding snow.,,139,07a-snow-shelters-avalanche#avalanche-terrain
+Whumpfing,A sudden muffled collapsing sound under snow indicating a weak buried layer that can trigger an avalanche.,,139,07a-snow-shelters-avalanche#whumpfing
+Cornice,An overhanging mass of wind-packed snow on a ridge crest that can break off under weight or warming.,,139,07a-snow-shelters-avalanche#cornice
+Altitude sickness,Illness triggered by lower oxygen pressure at high elevation causing headache nausea and fatigue.,,147,07b-high-altitude#altitude-sickness
+Acclimatization,Gradual physiological adaptation to lower oxygen levels achieved by ascending slowly and resting at elevation.,,147,07b-high-altitude#acclimatization
+HAPE,High-Altitude Pulmonary Edema—life-threatening fluid buildup in the lungs at high elevation requiring immediate descent.,,147,07b-high-altitude#hape
+HACE,High-Altitude Cerebral Edema—life-threatening brain swelling at high elevation causing confusion and loss of balance.,,147,07b-high-altitude#hace
+Heat exhaustion,Heat-related illness marked by heavy sweating weakness and dizziness before core temperature reaches critical failure.,,157,08-desert-extreme-heat#heat-exhaustion
+Heatstroke,A life-threatening emergency where core temperature exceeds 40 C (104 F) with confusion or altered mental status.,,157,08-desert-extreme-heat#heatstroke
+Evaporative cooling,Lowering body temperature as sweat or water evaporates from the skin into dry air.,,157,08-desert-extreme-heat#evaporative-cooling
+Solar still,A plastic-sheet pit that condenses ground moisture using sunlight though it yields very small water volumes.,,165,08-desert-extreme-heat#solar-still
+Dry wash,A normally dry desert channel or wadi that carries severe flash-flood risk during distant storms.,,165,08-desert-extreme-heat#dry-wash
+Elevated platform,A raised sleeping bed built above damp jungle or swamp ground to stay dry and away from crawling insects.,,173,09-jungle-wet-climates#elevated-platform
+Immersion foot,Skin and tissue breakdown from prolonged wetness and warmth or cold in swamp jungle or maritime settings.,,173,09-jungle-wet-climates#immersion-foot
+Vector-borne illness,Infections transmitted by biting insects such as mosquitoes or ticks common in tropical and wet environments.,,179,09-jungle-wet-climates#vector-borne-illness
+Tidal range,The vertical difference between high tide and low tide that determines safe shoreline camping height.,,185,10-coastal-cold-water#tidal-range
+Rip current,A narrow fast-moving seaward channel of water along a beach that pulls swimmers away from shore.,,185,10-coastal-cold-water#rip-current
+Cold-water shock,An involuntary gasp reflex and rapid breathing triggered in the first minute of sudden immersion in cold water.,,193,10-coastal-cold-water#cold-water-shock
+1-10-1 principle,A cold-water survival guideline: 1 minute to control breathing 10 minutes of meaningful movement and about 1 hour before unconsciousness.,,193,10-coastal-cold-water#1-10-1-principle
+HELP posture,Heat Escape Lessening Posture—tucking knees to chest with arms crossed while wearing a life jacket to slow cold-water heat loss.,,193,10-coastal-cold-water#help-posture
+Topographic map,A detailed map using contour lines and symbols to depict terrain elevation slopes and water features.,,207,11-field-navigation#topographic-map
+Contour line,A line on a topographic map connecting points of equal elevation whose spacing reveals slope steepness.,,207,11-field-navigation#contour-line
+Magnetic declination,The angle between true north and magnetic north that must be adjusted when aligning map and compass.,,207,11-field-navigation#magnetic-declination
+Bearing,The compass direction expressed in degrees from north toward a chosen landmark or travel destination.,,207,11-field-navigation#bearing
+Shadow-stick method,A daytime technique tracking the tip of a stick's shadow over time to establish an approximate east-west line.,,217,11-field-navigation#shadow-stick-method
+Polaris,The North Star positioned near the northern celestial pole used to estimate true north in the Northern Hemisphere.,,217,11-field-navigation#polaris
+Handrail,A linear terrain feature such as a river ridge or trail followed to stay oriented during travel.,,217,11-field-navigation#handrail
+Rule of Three signal,The universal wilderness distress pattern of three repeated blasts flashes or fires spaced evenly apart.,,225,12-signaling-and-rescue#rule-of-three-signal
+Signal mirror,A reflective aiming mirror that flashes sunlight over many miles to attract aircraft or distant rescuers.,,225,12-signaling-and-rescue#signal-mirror
+Pea-less whistle,An emergency whistle with no internal ball that works when wet or freezing and carries farther than shouting.,,225,12-signaling-and-rescue#pea-less-whistle
+Personal Locator Beacon,A registered emergency radio beacon that transmits a distress signal and GPS position via rescue satellites.,,233,12-signaling-and-rescue#personal-locator-beacon
+Satellite messenger,A handheld two-way satellite device capable of sending SOS alerts and text updates outside cellular coverage.,,233,12-signaling-and-rescue#satellite-messenger
+Lightning position,A low crouched stance on the balls of the feet with heels touching used only as a last resort when caught exposed in a lightning storm.,,239,13-weather-and-wildlife#lightning-position
+Anvil cloud,A tall flat-topped cumulonimbus thunderhead whose spreading top signals approaching lightning and severe weather.,,239,13-weather-and-wildlife#anvil-cloud
+Bear canister,A rigid scent-resistant container that prevents bears and other wildlife from accessing camp food.,,246,13-weather-and-wildlife#bear-canister
+Scene safety,Assessing immediate environmental hazards such as rockfall traffic or unstable ice before approaching an injured person.,,253,14-wilderness-triage#scene-safety
+Direct pressure,Firm steady pressure applied over a wound to slow or stop severe external bleeding.,,253,14-wilderness-triage#direct-pressure
+Tourniquet,A tight constricting band applied above a life-threatening limb bleed when direct pressure cannot stop hemorrhage.,,253,14-wilderness-triage#tourniquet
+Circulatory shock,A life-threatening circulatory failure where tissues receive insufficient oxygen-rich blood after severe injury or fluid loss.,,253,14-wilderness-triage#circulatory-shock

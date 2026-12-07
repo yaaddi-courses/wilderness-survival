@@ -1,0 +1,24 @@
+{
+  "id": "7e4b2c91a638",
+  "title": "Survival in Difficult Environments",
+  "description": "Learn the core principles of wilderness survival across extreme cold, high altitude, deserts, jungles, and coasts — priorities, shelter, water treatment, fire craft, thermal emergencies, navigation, and rescue signaling. For general map and landform basics, see World Geography. Educational study material only, not professional medical or emergency training.",
+  "image": "cover.png",
+  "file": "wilderness-survival.yaaddi",
+  "yaaddiFile": "wilderness-survival.yaaddi",
+  "version": "0.1.0",
+  "minAppVersion": "1.2.0",
+  "tags": [
+    "survival",
+    "wilderness",
+    "outdoors",
+    "emergency",
+    "navigation"
+  ],
+  "changelog": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-06",
+      "notes": "First release: 14 decks, 16 articles, and 319 cards on survival in cold, altitude, desert, jungle, and coastal settings."
+    }
+  ]
+}
