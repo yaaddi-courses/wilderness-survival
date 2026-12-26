@@ -5,7 +5,7 @@
   "image": "cover.png",
   "file": "wilderness-survival.yaaddi",
   "yaaddiFile": "wilderness-survival.yaaddi",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "minAppVersion": "1.2.0",
   "tags": [
     "survival",
@@ -19,6 +19,11 @@
       "version": "0.1.0",
       "date": "2026-12-06",
       "notes": "First release: 14 decks, 16 articles, and 319 cards on survival in cold, altitude, desert, jungle, and coastal settings."
+    },
+    {
+      "version": "0.1.1",
+      "date": "2026-12-25",
+      "notes": "Updated cards, cover, and added card pictures."
     }
   ]
 }
