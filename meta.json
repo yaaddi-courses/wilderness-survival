@@ -5,7 +5,7 @@
   "image": "cover.png",
   "file": "wilderness-survival.yaaddi",
   "yaaddiFile": "wilderness-survival.yaaddi",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "minAppVersion": "1.2.0",
   "tags": [
     "survival",
@@ -24,6 +24,11 @@
       "version": "0.1.1",
       "date": "2026-12-25",
       "notes": "Updated cards, cover, and added card pictures."
+    },
+    {
+      "version": "0.1.2",
+      "date": "2026-12-26",
+      "notes": "Removed answer hints on shelter and emergency beacon questions."
     }
   ]
 }
