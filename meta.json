@@ -5,7 +5,7 @@
   "image": "cover.png",
   "file": "wilderness-survival.yaaddi",
   "yaaddiFile": "wilderness-survival.yaaddi",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "minAppVersion": "1.2.0",
   "tags": [
     "survival",
@@ -29,6 +29,11 @@
       "version": "0.1.2",
       "date": "2026-12-26",
       "notes": "Removed answer hints on shelter and emergency beacon questions."
+    },
+    {
+      "version": "0.1.3",
+      "date": "2026-12-27",
+      "notes": "Clearer wording and formatting in cards and articles. New, sharper pictures."
     }
   ]
 }

@@ -10,7 +10,7 @@ Pathogens are microscopic organisms that cause illness when you swallow them. In
 
 ## Rolling boil {#rolling-boil}
 
-A rolling boil is water bubbling vigorously across the whole surface, not just simmering at the edges. Heat destroys protozoa, bacteria, and viruses alike, making boiling the most reliable field method. At sea level, bringing water to a full rolling boil for one minute kills disease-causing organisms. Above 2,000 meters, water boils at a lower temperature, so extending the boil to three minutes adds a safety margin. Boiling does not remove mud or chemical pollutants, so let sediment settle or strain it through clean cloth first.
+A rolling boil is water bubbling vigorously across the whole surface, not just simmering at the edges. Heat destroys protozoa, bacteria, and viruses alike, making boiling the most reliable field method. At sea level, bringing water to a full rolling boil for one minute kills disease-causing organisms. Above 2,000 meters (about 6,500 feet), water boils at a lower temperature, so extending the boil to three minutes adds a safety margin. Boiling does not remove mud or chemical pollutants, so let sediment settle or strain it through clean cloth first.
 
 ## Microfiltration {#microfiltration}
 

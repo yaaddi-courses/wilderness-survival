@@ -31,3 +31,7 @@
 - `card247.webp`: "Generated with Google Gemini" (photorealistic illustration for the card's statement) by Google Gemini, AI-generated (no copyright holder), https://gemini.google.com
 - `card254.webp`: "Generated with Google Gemini" (photorealistic illustration for the card's statement) by Google Gemini, AI-generated (no copyright holder), https://gemini.google.com
 - `card264.webp`: "Generated with Google Gemini" (photorealistic illustration for the card's statement) by Google Gemini, AI-generated (no copyright holder), https://gemini.google.com
+
+## Pictures replaced 2026-12-27
+
+- unit14.png: generated with Google Gemini (web), 2026-12-27.

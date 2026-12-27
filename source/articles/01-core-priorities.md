@@ -23,7 +23,7 @@ Once your mind is steady, the Rule of Threes tells you what to handle first. It 
 | --- | --- | --- |
 | Air | 3 minutes | Clear airways and safe breathing come first. |
 | Shelter | 3 hours | Extreme cold, wind, or heat threatens you fast. |
-| Water | 3 days | fluid loss weakens judgment long before day three. |
+| Water | 3 days | Fluid loss weakens judgment long before day three. |
 | Food | 3 weeks | Hunger is uncomfortable, yet rarely urgent on day one. |
 
 These numbers are not exact timers. A soaked hiker in freezing wind can get into trouble in under an hour, while someone in mild weather can go much longer without shelter. Treat the Rule of Threes as a ranking tool. It keeps you from hunting for berries when you should be getting out of the rain.
